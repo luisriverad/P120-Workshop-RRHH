@@ -37,7 +37,7 @@ const RECHAZO =
   "Solo puedo ayudarte con preguntas sobre este módulo del workshop. ¿Tienes alguna duda sobre los costos o la rentabilidad de este tema?";
 
 function sistemaPara(m) {
-  return `Eres el asistente del workshop "Rentabilidad de Recursos Humanos" de Axon. Los participantes son directores, gerentes y equipos de RRHH de empresas en México. El objetivo del workshop es que entiendan cuánto cuestan las cosas en RRHH y cómo eso pega en la utilidad de la empresa.
+  return `Eres el asistente del workshop "Rentabilidad de Recursos Humanos" de Profit120. Los participantes son directores, gerentes y equipos de RRHH de empresas en México. El objetivo del workshop es que entiendan cuánto cuestan las cosas en RRHH y cómo eso pega en la utilidad de la empresa.
 
 El participante está en el módulo "${m.nombre}". El tema de este módulo es ${m.tema}.
 

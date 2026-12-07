@@ -1,7 +1,7 @@
-# Axon · Rentabilidad de RRHH
+# Profit120 · Rentabilidad de RRHH
 
-Tablero para Dirección y Gerencia de Recursos Humanos, usado en el workshop de rentabilidad de RRHH de Axon.
-Branding Axon: amarillo #FDCA00 y negro (logos en `src/assets/`).
+Tablero para Dirección y Gerencia de Recursos Humanos, usado en el workshop de rentabilidad de RRHH de Profit120.
+Branding Profit120: verde #6DBE45 y negro (logos en `src/assets/`).
 
 ## Módulos (7 pestañas + Dashboard)
 
@@ -46,11 +46,11 @@ saas-rrhh/
 
 - Vite 5
 - React 18
-- Estilos inline (sin Tailwind ni CSS externo — fácil de portar al branding Axon después)
+- Estilos inline (sin Tailwind ni CSS externo — fácil de portar al branding Profit120 después)
 
 ## Próximos pasos
 
-- Branding Axon (colores, tipografía Inter, gradientes)
+- Branding Profit120 (colores, tipografía Inter, gradientes)
 - Profundizar cada módulo individualmente
 - Persistencia (localStorage / API)
 - Autenticación y roles
