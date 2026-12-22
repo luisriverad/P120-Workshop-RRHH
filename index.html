@@ -13,6 +13,13 @@
       ::selection { background: #cfe7c0; color: #0f172a; }
       *:focus-visible { outline: 2px solid #367f1f; outline-offset: 2px; }
 
+      /* Encabezado de marca que solo aparece al imprimir / exportar PDF */
+      .print-only { display: none; }
+      @media print {
+        .print-only { display: flex !important; }
+        .print-brand { align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 10px; margin-bottom: 14px; border-bottom: 2px solid #6dbe45; font-size: 10px; color: #64748b; }
+      }
+
       /* Vista del Aula: se oculta la información del módulo y queda solo el Aula */
       .modo-aula > * > *:not(.aula-root) { display: none !important; }
 

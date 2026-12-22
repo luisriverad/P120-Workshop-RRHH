@@ -14033,6 +14033,10 @@ function Desempeno() {
       {planBox && (
         <div className="plan-print-overlay" onClick={cerrarPlan} style={{ position: "fixed", inset: 0, background: "rgba(15,23,42,0.55)", backdropFilter: "blur(3px)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 120, padding: 16 }}>
           <div className="plan-print-card" onClick={(e) => e.stopPropagation()} style={{ background: "#fff", borderRadius: 12, width: 640, maxWidth: "96vw", maxHeight: "92vh", overflowY: "auto", border: "1px solid " + COLOR.border, boxShadow: COLOR.shadowHover }}>
+            <div className="print-only print-brand" style={{ padding: "0 24px" }}>
+              <img src={logoMarca} alt="Profit120" style={{ height: 26, width: "auto", display: "block" }} />
+              <span>Rentabilidad de Recursos Humanos · www.profit120.com</span>
+            </div>
             <div style={{ position: "relative", padding: "22px 24px", background: `radial-gradient(circle at 100% 0%, ${hexA(planBox.accent, 0.2)} 0%, transparent 60%), linear-gradient(135deg, ${hexA(planBox.accent, 0.12)} 0%, ${hexA(planBox.accent, 0.05)} 100%), #fff`, borderBottom: "1px solid " + COLOR.border, borderRadius: "12px 12px 0 0" }}>
               <button className="plan-no-print" onClick={cerrarPlan} style={{ position: "absolute", top: 14, right: 14, border: "none", background: "transparent", fontSize: 20, cursor: "pointer", color: COLOR.textMuted, lineHeight: 1 }}>×</button>
               <div style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1, color: planBox.accent, display: "inline-flex", alignItems: "center", gap: 6 }}>
@@ -14468,6 +14472,12 @@ export default function SaaSRRHH() {
         </div>
       </div>
 
+      {/* Encabezado de marca solo para impresión / PDF */}
+      <div className="print-only print-brand">
+        <img src={logoMarca} alt="Profit120" style={{ height: 26, width: "auto", display: "block" }} />
+        <span>Rentabilidad de Recursos Humanos · www.profit120.com</span>
+      </div>
+
       {/* Layout: sidebar izquierdo + contenido */}
       <div style={S.layout}>
         {/* Sidebar de catálogo a la IZQUIERDA */}
@@ -14622,7 +14632,7 @@ export default function SaaSRRHH() {
         fontSize: 11, color: "#64748b",
       }}>
         <a href="https://www.profit120.com" target="_blank" rel="noopener noreferrer" style={{ color: "#475569", fontWeight: 600, textDecoration: "none" }}>
-          www.Profit120.com
+          www.profit120.com
         </a>
         <div style={{ display: "flex", alignItems: "center", gap: 8, letterSpacing: 0.2 }}>
           <span>Plataforma creada por <strong style={{ color: "#334155" }}>AXON B2B</strong></span>

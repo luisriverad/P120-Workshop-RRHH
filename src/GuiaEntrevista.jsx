@@ -1,4 +1,6 @@
 import { useState } from "react";
+import logoMarca from "./assets/profit120-logo.png";
+import logoAxonB2B from "./assets/axon-logo.png";
 
 const questions = [
   { es: "¿Cuáles son tus debilidades?" },
@@ -20,18 +22,18 @@ const questions = [
 
 // Estilos alineados con SaaSRRHH.jsx
 const S = {
-  page: { minHeight: "100vh", background: "#ffffff", color: "#000", fontFamily: "system-ui, -apple-system, sans-serif" },
-  topbar: { borderBottom: "1px solid #ccc", padding: "16px 24px", display: "flex", alignItems: "center", justifyContent: "space-between" },
+  page: { minHeight: "100vh", display: "flex", flexDirection: "column", background: "#ffffff", color: "#0f172a", fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" },
+  topbar: { borderBottom: "1px solid #e2e8f0", padding: "18px 28px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16, flexWrap: "wrap" },
   title: { fontSize: 20, fontWeight: 700 },
   subtitle: { fontSize: 12, color: "#666" },
-  content: { padding: 24, maxWidth: 1200, margin: "0 auto" },
+  content: { padding: 24, maxWidth: 1200, margin: "0 auto", width: "100%", boxSizing: "border-box", flex: 1 },
   h2: { fontSize: 18, fontWeight: 700, marginBottom: 4 },
   h3: { fontSize: 14, fontWeight: 700, marginTop: 20, marginBottom: 8 },
   hint: { fontSize: 12, color: "#666", marginBottom: 16 },
   card: { border: "1px solid #ccc", borderRadius: 6, padding: 16, marginBottom: 16, background: "#fff" },
   kpiLabel: { fontSize: 11, fontWeight: 800, color: "#0f172a", textTransform: "uppercase", letterSpacing: 0.6 },
-  btn: { padding: "8px 14px", border: "1px solid #000", background: "#000", color: "#fff", borderRadius: 4, fontSize: 12, fontWeight: 600, cursor: "pointer", fontFamily: "inherit" },
-  btnGhost: { padding: "8px 14px", border: "1px solid #ccc", background: "#fff", color: "#000", borderRadius: 4, fontSize: 12, fontWeight: 600, cursor: "pointer", fontFamily: "inherit" },
+  btn: { padding: "9px 16px", border: "none", background: "linear-gradient(135deg, #4e9a2e 0%, #367f1f 100%)", color: "#fff", borderRadius: 6, fontSize: 12, fontWeight: 700, cursor: "pointer", fontFamily: "inherit", letterSpacing: 0.2, boxShadow: "0 1px 2px rgba(54, 127, 31, 0.25)" },
+  btnGhost: { padding: "9px 16px", border: "1px solid #e2e8f0", background: "#fff", color: "#0f172a", borderRadius: 6, fontSize: 12, fontWeight: 600, cursor: "pointer", fontFamily: "inherit", letterSpacing: 0.2 },
 };
 
 export default function GuiaEntrevista({ onClose }) {
@@ -199,9 +201,13 @@ Las 5 habilidades deben ser las más relevantes detectadas en las respuestas (ej
     <div style={S.page}>
       {/* Topbar — mismo estilo que el sistema */}
       <div style={S.topbar}>
-        <div>
-          <div style={S.title}>Guía de Preguntas de Entrevista</div>
-          <div style={S.subtitle}>15 preguntas conductuales con score 1-5 y notas por pregunta</div>
+        <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+          <img src={logoMarca} alt="Profit120" style={{ height: 30, width: "auto", display: "block" }} />
+          <div style={{ width: 1, height: 34, background: "#e2e8f0" }} />
+          <div>
+            <div style={S.title}>Guía de Preguntas de Entrevista</div>
+            <div style={S.subtitle}>15 preguntas conductuales con score 1-5 y notas por pregunta</div>
+          </div>
         </div>
         <div style={{ display: "flex", gap: 8 }}>
           <button style={S.btnGhost} onClick={onClose}>← Volver a Cobertura</button>
@@ -454,6 +460,16 @@ Las 5 habilidades deben ser las más relevantes detectadas en las respuestas (ej
           </div>
         )}
       </div>
+      <footer style={{ borderTop: "1px solid #e2e8f0", padding: "14px 28px", background: "#fafafa", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", fontSize: 11, color: "#64748b" }}>
+        <a href="https://www.profit120.com" target="_blank" rel="noopener noreferrer" style={{ color: "#475569", fontWeight: 600, textDecoration: "none" }}>
+          www.profit120.com
+        </a>
+        <div style={{ display: "flex", alignItems: "center", gap: 8, letterSpacing: 0.2 }}>
+          <span>Plataforma creada por <strong style={{ color: "#334155" }}>AXON B2B</strong></span>
+          <img src={logoAxonB2B} alt="Axon" style={{ height: 20, width: "auto", display: "block", margin: "0 2px" }} />
+          <a href="https://www.axonb2b.ai" target="_blank" rel="noopener noreferrer" style={{ color: "#475569", fontWeight: 600, textDecoration: "none" }}>www.axonb2b.ai</a>
+        </div>
+      </footer>
     </div>
   );
 }
